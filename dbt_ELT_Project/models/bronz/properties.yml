@@ -1,0 +1,11 @@
+version: 2
+
+models:
+  - name: bronz_sale
+    columns:
+      - name: sales_id
+        data_tests:
+          - unique
+          - not_null
+  
+ 

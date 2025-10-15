@@ -32,5 +32,20 @@ clean-targets:         # directories to be removed by `dbt clean`
 models:
   dbt_ELT_Project:
     # Config indicated by + and applies to all files under models/example/
-    example:
-      +materialized: view
+    bronz:
+      +materialized: table
+      +schema:  bronz
+    silver:
+      +materialized: table
+      +schema:  bronz
+    gold:
+      +materialized: table
+      +schema:  bronz
+
+seeds:
+  dbt_ELT_Project:
+    +schema: bronz
+
+
+    
+    
