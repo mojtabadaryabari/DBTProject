@@ -37,14 +37,18 @@ models:
       +schema:  bronz
     silver:
       +materialized: table
-      +schema:  bronz
+      +schema:  silver
     gold:
       +materialized: table
-      +schema:  bronz
-
+      +schema:  gold
+  
 seeds:
   dbt_ELT_Project:
-    +schema: bronz
+    +schema:  bronz
+
+    
+
+
 
 
     

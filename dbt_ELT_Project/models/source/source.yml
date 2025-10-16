@@ -13,5 +13,6 @@ sources:
       - name: dim_store
       - name: fact_returns
       - name: fact_sales
+      - name: item
 
 
